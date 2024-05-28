@@ -1,7 +1,3 @@
-Certainly! Here's a draft for the start of a wiki page for the "Dubs Meetup" project:
-
----
-
 # Dubs Meetup Wiki
 
 ## Table of Contents
@@ -93,15 +89,5 @@ The architecture of Dubs Meetup is designed to separate concerns and improve sca
 - **Event Scheduling:** Create and manage family events.
 - **Social Networking:** Connect with family members, share updates, and stay in touch.
 
-## Contributing
-We welcome contributions to Dubs Meetup! Please read our [Contributing Guidelines](#) to get started.
-
-## License
-Dubs Meetup is licensed under the [MIT License](#). See the LICENSE file for more details.
-
 ## Contact
-For any questions or feedback, please contact us at [youremail@example.com](mailto:youremail@example.com).
-
----
-
-This draft should give you a solid foundation for your wiki page. Feel free to expand on any sections as needed!
+For any questions or feedback, please contact us at [hdub-bb@hotmail.com](mailto:hdub-bb@hotmail.com).
